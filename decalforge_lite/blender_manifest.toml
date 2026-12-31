@@ -1,9 +1,9 @@
 schema_version = "1.0.0"
 
 id = "polyforge_decalforge_lite"
-version = "1.0.0"
+version = "2.0.0"
 name = "PolyForge DecalForge Lite"
-tagline = "Free 1-Click Curved-Surface Procedural Decals for Blender 4.2 - 5.3+ (EEVEE & Cycles)"
+tagline = "Free live GPU curved-surface decal stamper and host-match"
 maintainer = "PolyForgeWorks <codesummer369@gmail.com>"
 type = "add-on"
 
