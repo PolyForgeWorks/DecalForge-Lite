@@ -1,28 +1,44 @@
-# DecalForge Lite — Free 1-Click Curved-Surface Decals for Blender 4.2 – 5.3+
+# DecalForge Lite v2.0 (Free Blender 4.2 – 5.3+ Extension)
 
-![DecalForge Lite Cover](assets/cover.png)
+Non-destructive curved-surface procedural decals for Blender 4.2 – 5.3+ (EEVEE Next & Cycles), featuring a **Live 3D GPU Interactive Stamper** and **Auto-Match Host Surface Material**.
 
-Add razor-sharp hard-surface bolts, vents, panel seams, hatches, and sci-fi sockets to **ANY curved mesh** in **1 click** — **100% FREE, open-source (GPL-3.0), zero texture packs!**
+![DecalForge v2.0 Showcase](images/decalforge_v2_qa_render.png)
 
-## Why DecalForge Looks Seamless on Curved Surfaces
-- **Automatic Curved Shrinkwrap**: Subdivided decal quads hug spheres, cylinders, helmets, and armor plates with zero floating corners.
-- **Custom Split Normal Transfer (`DATA_TRANSFER`)**: Copies the target mesh's exact smooth normals onto every decal so reflections blend seamlessly in BOTH **EEVEE Next** & **Cycles**.
-- **Interactive Click-to-Stamp Mode**: Left-click anywhere on your 3D mesh in the viewport to stamp decals!
+## What's New in v2.0.0
 
-## What's Included in Free Lite (GPL-3.0)
-- **6 Infinite-Resolution Procedural Decals**: Hex Socket Bolt, Countersunk Screw, Cooling Vent Slots, Armor Panel Seam, Maintenance Hatch, Sci-Fi Power Socket
-- **Live N-Panel Controls**: Size, Rotation, Surface Offset, Normal/Bump Depth, Color, Metallic & Roughness
-- **Zero Shadow Box Artifacts** (`visible_shadow = False` + `DITHERED` transparent cutout)
+- **Live 3D Viewport GPU Interactive Stamper**: Hover over any curved mesh with a tangent-aligned 3D preview reticle and bottom HUD. Adjust everything without leaving the viewport:
+  - `LMB`: Stamp decal continuously
+  - `Mouse Wheel`: Resize decal live
+  - `Q` / `E` (or `Shift + Wheel`): Rotate decal live
+  - `Alt + Wheel`: Tweak surface offset
+  - `[` / `]`: Cycle presets on the fly
+  - `M`: Toggle Auto-Match Host Surface Material
+  - `Backspace`: Undo last stamp without exiting stamp mode
+- **Auto-Match Host Surface Material**: Samples the target polygon's `Principled BSDF` Base Color, Metallic, and Roughness so bolts, vents, and hatches blend directly into painted armor, brushed metal, or plastic.
+- **Upgraded Cavity AO Depth**: Recessed vents, sockets, and panel grooves include subtle cavity darkening for stronger 3D depth in both EEVEE Next and Cycles.
+- **Batch Multi-Decal Inspector & Re-Project**: Select multiple decals to adjust bump depth, color, metallic, roughness, or snap decals back onto edited geometry in one click.
 
-## Installation (Blender 4.2 – 5.3+)
-1. Download **`polyforge_decalforge_lite-1.0.0.zip`** from [**Releases**](https://github.com/PolyForgeWorks/DecalForge-Lite/releases/latest) (also on [Gumroad](https://polyforgeworks.gumroad.com/l/decalforge-lite) & [itch.io](https://polyforgeworks.itch.io/decalforge-lite)).
-2. Open Blender → `Edit` → `Preferences` → `Get Extensions` → Top-right arrow (`v`) → **`Install from Disk...`**
-3. Select the `.zip`, press **`N`** in 3D Viewport → **`DecalForge`** tab → click **Click-to-Stamp on Mesh**!
+## Free Lite vs. Pro v2.0
 
----
+| Feature | **Lite v2.0 (Free, GPL-3.0)** | **Pro v2.0 ($14.25 w/ code `DECAL25`)** |
+| :--- | :---: | :---: |
+| Live 3D GPU Interactive Stamper | Included | Included + **Live `X/Y/Z` Dual-Reticle Symmetry** |
+| Auto-Match Host Material & Batch Inspector | Included | Included |
+| Procedural Curved Decals (Shrinkwrap + Custom Normals) | 6 Core Decals | **24 Studio Decals** (+Torx, TIG Weld Seam, Corner Bracket, Cable Grommet, Rust Streak, Glow Chevrons, Battle Damage) |
+| 1-Click Edge-Loop Rivet & Seam Arrays | — | Included |
+| Aspect-Safe Custom PNG & Black/White Stencil Importer + Paint Wear | — | Included (with Live PNG Stamping) |
+| Rotation-Preserving X/Y/Z Mirror + Freeze & Join for UE5/Unity/Godot | — | Included |
 
-## Upgrade to DecalForge Pro (25% OFF for Lite Users — $14.25)
-Unlock **18 Total Procedural Decals** (Hazard Warning Stripes, Glowing Cyber LED, Honeycomb Grille, Armor Impact Crater, Battle Scratches, Oil Grime, Barcode Stencil, Optical Lens, Heat Sink) + **Custom PNG Importer** + **1-Click X/Y/Z Mirror** + **1-Click Freeze for UE5/Unity/Godot Export**:
-- [**Unlock DecalForge Pro — $14.25 (25% OFF with code `DECAL25`)**](https://polyforgeworks.gumroad.com/l/decalforge-pro/DECAL25)
+- **Download Free Lite v2.0.0**: [Latest Release](https://github.com/PolyForgeWorks/DecalForge-Lite/releases/latest)
+- **Upgrade to DecalForge Pro v2.0 (25% OFF — `$14.25`)**: [Gumroad (`DECAL25`)](https://polyforgeworks.gumroad.com/l/decalforge-pro/DECAL25)
+- **Live Interactive Showcase**: [polyforgeworks.github.io/#decalforge](https://polyforgeworks.github.io/#decalforge)
 
-**Support & Feature Requests:** `codesummer369@gmail.com`
+## Installation
+
+1. Download `decalforge-lite-2.0.0.zip` from [Releases](https://github.com/PolyForgeWorks/DecalForge-Lite/releases/latest).
+2. In Blender 4.2 – 5.3+: `Edit -> Preferences -> Get Extensions -> Install from Disk...`
+3. Open **3D Viewport -> Sidebar (`N`) -> `DecalForge`**.
+
+## Support & Bug Reports
+
+Report bugs on [GitHub Issues](https://github.com/PolyForgeWorks/DecalForge-Lite/issues) or email `codesummer369@gmail.com`.
