@@ -1,5 +1,7 @@
 # DecalForge Lite v2.0 (Free Blender 4.2 – 5.3+ Extension)
 
+![DecalForge-Lite 2027 Showcase](images/decalforge_2027_hero.jpg)
+
 Non-destructive curved-surface procedural decals for Blender 4.2 – 5.3+ (EEVEE Next & Cycles), featuring a **Live 3D GPU Interactive Stamper** and **Auto-Match Host Surface Material**.
 
 ![DecalForge v2.0 Showcase](images/decalforge_v2_qa_render.png)
